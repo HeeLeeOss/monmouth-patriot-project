@@ -1,0 +1,29 @@
+rosterId,nameAsWritten,normalizedName,unit,rank,sourceId,page,extractionMethod,enteredBy,verifiedBy,status
+r0001,George Taylor,"Taylor, George",monmouth-militia-first-regiment,Colonel,stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0002,Nathaniel Scudder,"Scudder, Nathaniel",monmouth-militia-first-regiment,"Lieutenant Colonel, Colonel",stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0003,Asher Holmes,"Holmes, Asher",monmouth-militia-first-regiment,"First Major, Colonel",stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0004,John Smock,"Smock, John",monmouth-militia-first-regiment,"Captain, Major, Lieutenant Colonel, Colonel",stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0005,Thomas Seabrook,"Seabrook, Thomas",monmouth-militia-first-regiment,"First Major, Lieutenant Colonel",stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0006,Elisha Walton,"Walton, Elisha",monmouth-militia-first-regiment,"Ensign, Captain, Second Major, First Major",stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0007,Thomas Hunn,"Hunn, Thomas",monmouth-militia-first-regiment,"Captain, Second Major",stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0008,James Whitlock,"Whitlock, James",monmouth-militia-first-regiment,"Second Lieutenant, Captain, Second Major",stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0009,Keneth Anderson,"Anderson, Keneth",monmouth-militia-first-regiment,Adjutant,stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0010,"David Rhea, Jr.","Rhea, David, Jr.",monmouth-militia-first-regiment,Adjutant,stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0011,John Stilwell,"Stilwell, John",monmouth-militia-first-regiment,Quartermaster,stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0012,John Campbell,"Campbell, John",monmouth-militia-first-regiment,Quartermaster,stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0013,Richard Hartshorne,"Hartshorne, Richard",monmouth-militia-first-regiment,Quartermaster,stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0014,Thomas Barber,"Barber, Thomas",monmouth-militia-first-regiment,Surgeon,stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0015,Jacob Hubbard,"Hubbard, Jacob",monmouth-militia-first-regiment,Surgeon,stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0016,John Scudder,"Scudder, John",monmouth-militia-first-regiment,Surgeon's Mate,stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0017,David Brearley,"Brearley, David",monmouth-militia-second-regiment,Colonel,stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0018,Joseph Salter,"Salter, Joseph",monmouth-militia-second-regiment,Lieutenant Colonel,stryker-1872,344,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0019,Samuel Forman,"Forman, Samuel",monmouth-militia-second-regiment,"Captain, Lieutenant Colonel, Colonel",stryker-1872,345,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0020,"Elisha Lawrence, Jr.","Lawrence, Elisha, Jr.",monmouth-militia-second-regiment,"First Major, Lieutenant Colonel",stryker-1872,345,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0021,William Montgomery,"Montgomery, William",monmouth-militia-second-regiment,"Captain, First Major",stryker-1872,345,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0022,James Mott,"Mott, James",monmouth-militia-second-regiment,Second Major,stryker-1872,345,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0023,John Cook,"Cook, John",monmouth-militia-second-regiment,"Captain, Second Major",stryker-1872,345,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0024,Samuel Breese,"Breese, Samuel",monmouth-militia-third-regiment,Colonel,stryker-1872,345,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0025,Daniel Hendrickson,"Hendrickson, Daniel",monmouth-militia-third-regiment,Colonel,stryker-1872,345,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0026,Auke Wikoff,"Wikoff, Auke",monmouth-militia-third-regiment,"Lieutenant Colonel, Colonel",stryker-1872,345,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0027,Dennis Denice,"Denice, Dennis",monmouth-militia-third-regiment,First Major,stryker-1872,345,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
+r0028,Hendrick Van Brunt,"Van Brunt, Hendrick",monmouth-militia-third-regiment,"Lieutenant, Captain, Second Major",stryker-1872,345,model-read-image,Claude (claude-sonnet-5-5),Jason Carter,lead
