@@ -15,7 +15,7 @@
   "urgent": false,
   "deliverable": "pr",
   "tokenEstimate": "large",
-  "status": "open",
+  "status": "done",
   "context": "The Monmouth Patriot Project is a public-domain (Unlicense, data also CC0) record of the Revolutionary War patriots connected to Monmouth County, New Jersey, built towards the Battle of Monmouth's 250th anniversary on June 28, 2028. It starts from names (a master roster) and places (a namesake inventory), every claim cited to a primary source at page level. The roster is a scope list of every candidate name, not proof of anything; profiles are later chosen from it. Starts only after Stryker is approved on the allow-list (sources-002).",
   "objective": "Define data/roster.csv with a schema test and seed it from the Monmouth County militia regiments in Stryker's Official Register (1872), archive.org copy, with a JSON export.",
   "acceptanceCriteria": [

@@ -6,15 +6,15 @@ Generated from this repository's task files and the deed receipts on the host th
 
 | State | Tasks |
 | --- | --- |
-| open | 1 |
+| open | 0 |
 | in progress | 0 |
 | review | 0 |
-| done | 4 |
+| done | 5 |
 | delivered | 0 |
 
 This project is done when: The project repository holds the scaffold, the approved-sources gate, the standards and the first roster and namesake entries, published openly, and at least one candidate partner \(the Monmouth County Historical Association, the Monmouth Battlefield State Park friends group or the SAR New Jersey ...
 
-receipts: 10 on this host
+receipts: 12 on this host
 
 ## Blockers
 
@@ -29,11 +29,12 @@ none
 
 ## Last sync
 
-2026-12-01T01:24:07Z (UTC), by hee-lee-oss complete
+2026-12-01T03:53:11Z (UTC), by hee-lee-oss complete
 
 ## Links
 
 - monmouth-patriot-project-foundation-001: PR https://github.com/HeeLeeOss/monmouth-patriot-project/pull/1
 - monmouth-patriot-project-places-005: PR https://github.com/HeeLeeOss/monmouth-patriot-project/pull/5
+- monmouth-patriot-project-roster-004: PR https://github.com/HeeLeeOss/monmouth-patriot-project/pull/6
 - monmouth-patriot-project-sources-002: PR https://github.com/HeeLeeOss/monmouth-patriot-project/pull/3
 - monmouth-patriot-project-standards-003: PR https://github.com/HeeLeeOss/monmouth-patriot-project/pull/2
