@@ -1,7 +1,8 @@
 # Attestation: roster batch r0001–r0028, Stryker's _Official Register_, Monmouth militia
 
-**State: awaiting a person's check.** No row has a `verifiedBy` yet. Under AC-12 and the `stryker-1872` allow-list
-entry, the batch is not ready to commit as verified until the second part below is completed.
+**State: checked by a person.** All 28 rows were checked against the page images by Jason Carter on 2026-11-30, and
+each row's `verifiedBy` is set. The second part below records the check under AC-12 and the `stryker-1872` allow-list
+entry.
 
 ## The source
 
@@ -52,9 +53,9 @@ The section starts below the Middlesex County entries on p. 344 and ends above "
 For each row, compare name, ranks, regiment and page with the page image. Correct `data/roster.csv` where it differs,
 put your name in `verifiedBy`, and run `node scripts/build-roster.ts` then `pnpm test`.
 
-- Checked by:
-- Date checked:
-- Rows checked:
-- Corrections made (row id, before, after), or "none":
+- Checked by: Jason Carter
+- Date checked: 2026-11-30
+- Rows checked: r0001–r0028
+- Corrections made (row id, before, after), or "none": none
 
-I compared each row listed above with the page image myself. (Signature or name):
+I compared each row listed above with the page image myself. (Signature or name): Jason Carter
