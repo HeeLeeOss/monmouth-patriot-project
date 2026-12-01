@@ -15,7 +15,7 @@
   "urgent": false,
   "deliverable": "pr",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "done",
   "context": "The Monmouth Patriot Project is a public-domain (Unlicense, data also CC0) record of the Revolutionary War patriots connected to Monmouth County, New Jersey, built towards the Battle of Monmouth's 250th anniversary on June 28, 2028. It starts from names (a master roster) and places (a namesake inventory), every claim cited to a primary source at page level. Many patriots are known today only by a bridge, park, road or marker; the gap between the name and the person is often the story. Starts only after GNIS and HMDB are approved on the allow-list (sources-002).",
   "objective": "Define place records for namesakes, monuments and markers with a schema test, and enter the first Monmouth County places named for Revolutionary figures from USGS GNIS and HMDB.",
   "acceptanceCriteria": [
